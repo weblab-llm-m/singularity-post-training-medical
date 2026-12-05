@@ -60,7 +60,7 @@ singularity-post-training-medical/
 |---|---|---|---:|---|---|
 | `igakuqa` | 医師国家試験 | 2023–2025年度（第117–119回） | 1,122問 | MCQ 99.5%（うち5択 99.2%）。単一選択 89% / 複数選択 11% | 厚生労働省が公開する国試問題。[jungokasai/IgakuQA](https://github.com/jungokasai/IgakuQA) を第95–119回に拡張したもの |
 | `specialist_exam_test_v2` | 専門医試験 | 13診療科 | 3,757問 | 5択MCQ 99.7%。単一選択 64% / 複数選択 36% | 各学会の専門医認定試験 過去問題集（市販書籍） |
-| `guideline_wrong_filtered` | 診療ガイドライン | 29領域 | 5,178問 | 5択MCQ 100%。単一選択 26% / 複数選択 74% | [Minds ガイドラインライブラリ](https://minds.jcqhc.or.jp/)の約300ガイドラインから自動生成し、フロンティアモデルが誤答した問題のみ抽出 |
+| `guideline_wrong_filtered` | 診療ガイドライン | 29領域 | 5,178問 | 5択MCQ 100%。単一選択 26% / 複数選択 74% | 診療ガイドラインの約300ガイドラインから自動生成し、フロンティアモデルが誤答した問題のみ抽出 |
 
 - 学習データは医師国試 2001–2022年度（第95–116回）。評価年度と完全に分離しているためデータリークはない
 - `guideline_wrong_filtered` は Pinpoint Tuning（30B）でのみ評価。RL系3手法（GRPO / GSPO / CHORD）では未実施
